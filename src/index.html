@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ff">
+  <title>KAYOU MLP TCG Player Hub</title>
+  <meta name="description" content="Explore the My Little Pony TCG card collection, learn the game, and find your next step in the KAYOU Player Hub.">
+  <link rel="stylesheet" href="styles.css?v=tutorial-flow-56">
+  <script src="card-catalog.js" defer></script>
+  <script src="app.js?v=tutorial-flow-56" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#main" aria-label="KAYOU Player Hub home">
+      <span class="brand-word">KAYOU</span><span class="brand-divider"></span><span class="brand-sub">PLAYER HUB</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#main" data-route="main">Main page</a>
+      <a href="#card-collection" data-route="card-collection">Card Collection</a>
+      <a href="#community" data-route="community">Community</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="how-to-play-menu">How to Play <span aria-hidden="true">⌄</span></button>
+        <div id="how-to-play-menu" class="nav-dropdown-menu">
+          <a href="#how-to-play" data-route="how-to-play">Interactive Tutorial</a>
+          <a href="https://www.youtube.com/watch?v=F1PQVxPw8BI" target="_blank" rel="noreferrer">Watch Video</a>
+          <button type="button" data-open-card-reference>Card Guide</button>
+          <a href="assets/references/mlp-tcg-4-page-flyer.pdf" target="_blank" rel="noreferrer">Full Rules</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="view-main" class="page-view" data-view="main">
+      <section class="home-hero">
+        <div class="hero-sparkles" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span class="sparkle-heart">♥</span><span class="sparkle-heart">♥</span><span class="sparkle-heart">♥</span></div>
+        <div class="hero-inner page-shell">
+          <div class="hero-copy">
+            <span class="eyebrow"><span class="eyebrow-star">✦</span> MLP CARD GAME · KAYOU</span>
+            <h1>A space for every <span>player.</span></h1>
+            <p>Meet the ponies, explore the cards, and learn the game one step at a time.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#card-collection">Explore the collection</a>
+              <a class="button button-secondary" href="#how-to-play">Learn to play</a>
+            </div>
+            <div class="hero-note"><span class="note-icon">✦</span> Friendship begins with every game.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-section page-shell" aria-labelledby="video-title">
+        <div class="video-copy"><span class="eyebrow">STEP INTO EQUESTRIA</span><h2 id="video-title">See the cards come to life</h2><p>Take a closer look at the My Little Pony card game from KAYOU.</p></div>
+        <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/naq6DZ7UpHc?rel=0" title="KAYOU My Little Pony Card Games — Friendships Begin" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </section>
+
+      <section id="boxes" class="box-section page-shell">
+        <div class="section-heading">
+          <div><span class="eyebrow">MY LITTLE PONY · KAYOU</span><h2>Card Box Collection</h2></div>
+        </div>
+        <div class="box-carousel-wrap">
+          <div id="box-grid" class="box-grid" aria-label="My Little Pony trading card game boxes"></div>
+          <div class="carousel-controls" aria-label="Card box carousel controls">
+            <button class="carousel-arrow" type="button" data-carousel-direction="-1" aria-label="Previous boxes">‹</button>
+            <span>Swipe to explore</span>
+            <button class="carousel-arrow" type="button" data-carousel-direction="1" aria-label="Next boxes">›</button>
+          </div>
+        </div>
+        <div class="box-shop-cta"><a class="button button-primary" href="https://shop.kayouofficial.com/promotions/discount-default/709307221271382019?spm=..index.header_1.1" target="_blank" rel="noreferrer">Shop Now ↗</a></div>
+      </section>
+
+      <section class="next-step-section page-shell">
+        <div class="next-step-copy"><span class="eyebrow">READY FOR YOUR FIRST TURN?</span><h2>Learn how to play</h2><p>Explore the game table and follow a guided turn at your own pace.</p><a class="button button-primary" href="#how-to-play">Start the tutorial</a></div>
+        <div class="next-step-art card-preview-stack" aria-label="Preview of real My Little Pony game cards"><img src="assets/cards/twilight-sparkle.webp" alt="Twilight Sparkle Character Card" loading="lazy"><img src="assets/cards/fluttershy.webp" alt="Fluttershy Character Card" loading="lazy"><img src="assets/cards/rainbow-dash.webp" alt="Rainbow Dash Character Card" loading="lazy"><span class="preview-sparkle" aria-hidden="true">✦</span></div>
+      </section>
+      <footer class="site-footer"><span>KAYOU / PLAYER HUB</span><span>Collect. Learn. Play.</span></footer>
+    </section>
+
+    <section id="view-card-collection" class="page-view card-collection-view" data-view="card-collection" hidden>
+      <div class="collection-shell page-shell">
+        <div class="collection-heading"><div><span class="eyebrow">MY LITTLE PONY · KAYOU</span><h1>Card Collection</h1><p>Browse the cards and open any one to see its type and details.</p></div><a class="text-link" href="https://www.kayouofficial.com/en-US/series/series-thjm5ibc" target="_blank" rel="noreferrer">Pinkie Pie official series ↗</a></div>
+        <div class="collection-toolbar"><label class="collection-search"><span aria-hidden="true">⌕</span><input id="card-search" type="search" placeholder="Search card code or name" aria-label="Search cards by code or name"></label><div id="card-type-filters" class="collection-filters" aria-label="Filter cards by type"></div><span id="collection-count" class="collection-count" aria-live="polite"></span></div>
+        <div id="card-collection-grid" class="card-collection-grid" aria-label="My Little Pony card collection"></div>
+      </div>
+      <footer class="site-footer"><span>KAYOU / PLAYER HUB</span><span>Collect. Learn. Play.</span></footer>
+    </section>
+
+    <section id="view-community" class="page-view community-view" data-view="community" hidden>
+      <div class="community-shell page-shell">
+        <section class="community-hero" aria-labelledby="community-title">
+          <div class="community-hero-copy">
+            <span class="eyebrow"><span class="eyebrow-star">✦</span> COMMUNITY HUB</span>
+            <h1 id="community-title">Make room for <span>every player.</span></h1>
+            <p>A shared home base for discovering cards, learning the table, and getting ready for your next game.</p>
+            <div class="community-hero-actions">
+              <a class="button button-primary" href="#how-to-play">Start with the tutorial</a>
+              <a class="button button-secondary" href="#card-collection">Explore the cards</a>
+            </div>
+          </div>
+          <div class="community-hero-stamp" aria-hidden="true"><span>✦</span><strong>Friendship<br>begins here</strong><span>♥</span></div>
+        </section>
+
+        <section class="community-conversations" aria-labelledby="community-start-title">
+          <div class="community-feed-heading">
+            <div class="community-section-heading"><span class="eyebrow">PLAYER CONVERSATIONS</span><h2 id="community-start-title">What are players talking about?</h2><p>Trade deck ideas, compare favorite cards, and help new players find their way.</p></div>
+            <button id="community-compose-toggle" class="button button-primary" type="button" aria-expanded="false" aria-controls="community-compose">＋ Start a discussion</button>
+          </div>
+          <p class="community-preview-note">Example conversations · posts you write here are a local preview.</p>
+          <form id="community-compose" class="community-compose" hidden>
+            <div class="community-compose-top"><strong>Start a conversation</strong><button id="community-compose-close" class="community-compose-close" type="button" aria-label="Close post composer">×</button></div>
+            <label>Topic<select id="community-post-category" required><option>Deck Ideas</option><option>Card Talk</option><option>New Players</option><option>Game Night</option></select></label>
+            <label>Post title<input id="community-post-title" type="text" maxlength="90" placeholder="What would you like to discuss?" required></label>
+            <label>Your post<textarea id="community-post-body" rows="4" maxlength="500" placeholder="Share a question, tip, or favorite moment…" required></textarea></label>
+            <button class="button button-primary" type="submit">Add to this preview</button>
+          </form>
+          <div class="community-filter-row" id="community-filters" aria-label="Filter conversations">
+            <button class="community-filter is-selected" type="button" data-community-filter="All posts" aria-pressed="true">All posts</button>
+            <button class="community-filter" type="button" data-community-filter="Deck Ideas" aria-pressed="false">Deck Ideas</button>
+            <button class="community-filter" type="button" data-community-filter="Card Talk" aria-pressed="false">Card Talk</button>
+            <button class="community-filter" type="button" data-community-filter="New Players" aria-pressed="false">New Players</button>
+            <button class="community-filter" type="button" data-community-filter="Game Night" aria-pressed="false">Game Night</button>
+          </div>
+          <div class="community-feed-grid">
+            <div id="community-post-list" class="community-post-list" aria-live="polite"></div>
+            <aside class="community-sidebar">
+              <section class="community-sidebar-card community-welcome-card"><span class="eyebrow">PULL UP A CHAIR</span><h3>Every player has a place here.</h3><p>Share what you are learning, ask for a tip, or celebrate a card you love.</p></section>
+              <section class="community-sidebar-card"><span class="eyebrow">PLAYER HUB SHORTCUTS</span><a href="#card-collection">Explore the Card Collection <span>→</span></a><a href="#how-to-play">Open the interactive tutorial <span>→</span></a><a href="https://www.youtube.com/watch?v=F1PQVxPw8BI" target="_blank" rel="noreferrer">Watch the gameplay video <span>↗</span></a></section>
+              <section class="community-sidebar-card community-prompt-card"><span class="eyebrow">TODAY'S TABLE TALK</span><p>Which card would you bring to your next game night?</p><button class="community-prompt-button" type="button" data-community-prompt="Which card would you bring to your next game night?">Answer in a post <span>↗</span></button></section>
+            </aside>
+          </div>
+        </section>
+      </div>
+      <footer class="site-footer"><span>KAYOU / PLAYER HUB</span><span>Collect. Learn. Play.</span></footer>
+    </section>
+
+    <section id="view-how-to-play" class="page-view" data-view="how-to-play" hidden>
+      <div class="tutorial-shell">
+        <div class="turn-toolbar">
+          <div class="turn-label"><span id="tutorial-hint-text" class="turn-hint-text">Click the glowing Confirm Main Character area.</span></div>
+          <div class="phase-tabs" role="group" aria-label="Tutorial controls">
+            <button class="phase-tab is-active" type="button" data-mode="prepare" aria-pressed="true">Prepare</button>
+            <button class="phase-tab" type="button" data-mode="play" aria-pressed="false">Play</button>
+            <button id="restart-game" class="phase-tab restart-tab" type="button">Restart</button>
+            <button class="phase-tab card-guide-tab" type="button" data-open-card-reference>Card Guide</button>
+            <button class="phase-tab win-condition-tab" type="button" data-open-win-condition>Win Condition</button>
+          </div>
+          <button id="mode-action" class="button button-primary turn-action" type="button" hidden>Start Turn</button>
+        </div>
+
+        <div class="tutorial-layout">
+          <section class="game-board" aria-label="Interactive game table">
+            <div class="board-topline"><span>PLAY TUTORIAL</span><span class="board-turn">TURN 1</span><span>YOUR ADVENTURE</span></div>
+            <div class="adventure-area board-zone" tabindex="0" role="button" data-zone="adventure"><span class="zone-label">YOUR ADVENTURE AREA</span><div id="adventure-slots" class="adventure-slots"><span class="empty-slot"></span><span class="empty-slot"></span><span class="empty-slot"></span></div></div>
+            <div class="board-row board-center-row">
+              <button class="board-zone main-character-zone" type="button" data-zone="main-character"><span class="zone-label">MAIN CHARACTER CARD</span><img id="main-character-card" class="board-feature-card board-card-image" src="assets/cards/SD01-RR-001.webp" alt="Twilight Sparkle Main Character Card"></button>
+              <div class="story-row"><span class="zone-label">STORY AREA</span><div class="story-board-stack"><div class="story-card-row board-zone" tabindex="0" role="button" data-zone="story-cards" aria-label="Story Cards"><img class="story-card" src="assets/cards/SD01A-C-006.webp" alt="Story Card: Consulting the Guide" hidden><img class="story-card" src="assets/cards/SD01A-C-007.webp" alt="Story Card: Through the Everfree Forest" hidden><img class="story-card" src="assets/cards/SD01A-C-008.webp" alt="Story Card: Over the Gorge" hidden><img class="story-card" src="assets/cards/SD01A-C-009.webp" alt="Story Card: Igniting the Sixth Element" hidden><span class="story-card-placeholder">Story cards</span></div><div id="plan-row" class="plan-row board-zone" tabindex="0" role="button" data-zone="plan-cards" aria-label="Plan Cards"><span class="plan-back-slot"><img src="assets/cards/card-back-main.png" alt="Face-down Plan Card" hidden></span><span class="plan-back-slot"><img src="assets/cards/card-back-main.png" alt="Face-down Plan Card" hidden></span><span class="plan-back-slot"><img src="assets/cards/card-back-main.png" alt="Face-down Plan Card" hidden></span><span class="plan-back-slot"><img src="assets/cards/card-back-main.png" alt="Face-down Plan Card" hidden></span><span class="plan-placeholder">Plan cards</span></div></div></div>
+              <button class="board-zone deck-zone retire-zone" type="button" data-zone="retirement"><span class="zone-label">RETIREMENT AREA</span><span id="retirement-empty" class="retirement-card-placeholder">Retired cards<br>appear here</span></button>
+            </div>
+            <div class="board-row board-resource-row">
+              <button class="board-zone deck-zone scene-deck-zone" type="button" data-zone="scene-deck"><span class="zone-label">SCENE DECK</span><img id="scene-deck-back" class="deck-back-image" src="assets/cards/card-back-scene.png" alt="Scene Deck card back"></button>
+              <div class="scene-area board-zone" tabindex="0" role="button" data-zone="scene-area"><span class="zone-label">SCENE AREA</span><div id="scene-slots" class="scene-slots"><img id="initial-scene-card" class="scene-card board-card-image" src="assets/cards/card-back-scene.png" alt="Face-down starting Scene Card"></div></div>
+              <button class="board-zone deck-zone player-deck-zone" type="button" data-zone="main-deck"><span class="zone-label">MAIN DECK</span><img id="main-deck-back" class="deck-back-image" src="assets/cards/card-back-main.png" alt="Main Deck card back"></button>
+            </div>
+            <div class="hand-area board-zone" tabindex="0" role="button" data-zone="hand"><span class="zone-label">YOUR HAND</span><div id="hand-cards" class="hand-cards"><span class="hand-placeholder">Draw five cards from the Main Deck</span></div></div>
+          </section>
+
+          <aside class="coach-panel" hidden aria-live="polite">
+            <section class="coach-popup" role="dialog" aria-modal="false" aria-labelledby="coach-title">
+            <button class="coach-close" type="button" aria-label="Close tutorial details">×</button>
+            <div class="lesson-card-media"><img id="lesson-card-image" src="assets/cards/SD01-RR-001.webp" alt="Twilight Sparkle Main Character Card"><span id="lesson-card-type">MAIN CHARACTER CARD</span></div>
+            <div class="lesson-card-copy"><span class="eyebrow">TABLE GUIDE</span><h2 id="coach-title">Main Character Card</h2><p id="coach-description">This is the main character card. This card represents one of us in the game and should be placed in the character card spot.</p><span id="coach-phase" class="lesson-phase">PREPARE</span></div>
+            <p class="coach-footnote">Click × or outside the card to close.</p>
+            </section>
+          </aside>
+        </div>
+        <p class="tutorial-rules-note">For more detailed rules and gameplay, see the <a href="https://www.youtube.com/watch?v=F1PQVxPw8BI" target="_blank" rel="noreferrer">video</a> and <a href="assets/references/mlp-tcg-4-page-flyer.pdf" target="_blank" rel="noreferrer">Full Rules</a>.</p>
+        <footer class="site-footer"><span>KAYOU / PLAYER HUB</span><span>Learn by doing.</span></footer>
+      </div>
+    </section>
+  </main>
+  <dialog id="box-open-dialog" class="box-open-dialog" aria-label="Card Collection">
+    <button class="dialog-close" type="button" aria-label="Close box opening">×</button>
+    <div class="box-open-content">
+      <div class="opening-stage" role="group" aria-label="Revealed cards. Swipe or use the arrows to browse.">
+        <div id="revealed-card-stack" class="revealed-card" aria-label="Pinkie Pie cards"></div>
+        <div class="opening-controls" aria-label="Card navigation"><button class="opening-arrow" type="button" data-card-slide="-1" aria-label="Previous card">‹</button><span id="card-slide-status" aria-live="polite">1 / 5</span><button class="opening-arrow" type="button" data-card-slide="1" aria-label="Next card">›</button></div>
+        <img id="opening-box-image" class="opening-box" src="" alt="">
+        <div class="tear-burst"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="box-open-copy"><button class="button button-primary" type="button" data-close-opening>Card Collection</button><p class="box-open-note">See more cards in Card Collection.</p></div>
+    </div>
+  </dialog>
+  <dialog id="card-detail-dialog" class="card-detail-dialog" aria-labelledby="detail-card-title">
+    <button class="dialog-close" type="button" aria-label="Close card details">×</button>
+    <div class="card-detail-layout">
+      <div class="detail-art-panel"><img id="detail-card-image" src="" alt=""></div>
+      <section class="detail-info">
+        <span class="eyebrow">MY LITTLE PONY · KAYOU</span>
+        <h2 id="detail-card-title">Twilight Sparkle</h2>
+        <p id="detail-card-code" class="detail-card-code">SD01A-C01</p>
+        <div class="detail-tags"><span id="detail-card-type" class="detail-type-tag">Character Card</span><span id="detail-pony-name" class="detail-pony-tag">Twilight Sparkle</span></div>
+        <dl class="detail-facts"><div><dt>Card type</dt><dd id="detail-card-type-copy">Card</dd></div><div id="detail-character-fact"><dt>Character</dt><dd id="detail-pony-copy">Twilight Sparkle</dd></div></dl>
+      </section>
+    </div>
+  </dialog>
+  <dialog id="card-reference-dialog" class="card-reference-dialog" aria-labelledby="card-reference-title">
+    <button class="dialog-close" type="button" aria-label="Close card guide">×</button>
+    <h2 id="card-reference-title" class="visually-hidden">MLP TCG Card Guide</h2>
+    <img src="assets/references/mlp-card-information-reference.png" alt="My Little Pony TCG card types, card information, and rarity reference">
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
